@@ -1,11 +1,5 @@
 DES646 - AI-Driven Storyboarding Assistant 🚀
 
-Team Members 👥
-- Anjali Maloth (210146)
-- Jerry Surakshitha (210472)
-- Lohit P Talavar (210564)
-- Yuvraj Singh Kharte (211210)
-- Priyanshi Meena (240804)
 
 Overview 📌
 - Streamlit app that turns a script/scene description into a storyboard.
